@@ -1,1 +1,1 @@
-Copyright - Zen Toolworks, Inc. 2017 
+Copyright © Zen Toolworks, Inc. 2017 
