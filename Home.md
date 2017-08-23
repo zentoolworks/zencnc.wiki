@@ -15,5 +15,6 @@ User Manual (Under Construction ...)
 ## [09. Stop/Pause and Resume](https://github.com/zentoolworks/zencnc/wiki/09.-Stop-Pause-and-Resume)
 ## [A0. Trouble Shooting](https://github.com/zentoolworks/zencnc/wiki/A0.-Trouble-Shooting)
 ## [A1. Feedback](https://github.com/zentoolworks/zencnc/wiki/A1.-Feedback)
+## [A2. Zen Toolworks Test Platform](https://github.com/zentoolworks/zencnc/wiki/A2.-Zen-CNC-Test-Platform)
 
 
