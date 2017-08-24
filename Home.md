@@ -1,8 +1,11 @@
 # Welcome to the zencnc wiki!
 
+
 Zen Toolworks CNC UI is providing a simple and efficient way to control your hobby CNC machine
 . 
 User Manual (Under Construction ...)
+
+![Main Screen](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_screen1.jpg)
 
 ## [01. Driver Installation](https://github.com/zentoolworks/zencnc/wiki/01.-Driver-Installation)
 ## [02. Software Installation](https://github.com/zentoolworks/zencnc/wiki/02.-Software-Installation)
