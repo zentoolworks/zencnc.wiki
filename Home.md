@@ -1,5 +1,6 @@
 # Welcome to the zencnc wiki!
 
+  ### Instructions of Zen Toolworks CNC Machine Kits, please go [here](https://github.com/zentoolworks/cnckits/wiki)
 
 Zen Toolworks CNC UI is providing a simple and efficient way to control your hobby CNC machine
 . 
